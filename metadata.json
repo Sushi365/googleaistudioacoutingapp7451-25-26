@@ -1,0 +1,8 @@
+{
+  "name": "REBUILT Scouting - Avenger 7451",
+  "description": "Official 2026 FRC REBUILT scouting application for Team 7451. Designed for high-speed data collection, tactical analysis, and tower climb tracking.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
